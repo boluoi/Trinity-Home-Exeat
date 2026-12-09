@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #222;
+}
+
+header {
+    background: #102c54;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h2 {
+    margin-bottom: 8px;
+}
+
+main {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.welcome {
+    background: white;
+    padding: 45px 30px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.welcome h1 {
+    color: #102c54;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+button {
+    background: #102c54;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d477d;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #102c54;
+    color: white;
+}
+
+
+#message {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-box {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.form-box h2 {
+    color: #102c54;
+    margin-bottom: 20px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-box button {
+    width: 100%;
+    margin: 5px 0 15px;
+}
+
+.form-box a {
+    color: #102c54;
+    font-weight: bold;
+}
+
+
+.form-box label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #102c54;
+    font-weight: bold;
+}
+
+.form-box input[type="date"] {
+    display: block;
+}
+
+
+
+.application-card {
+    background: #f3f5fa;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.application-card p {
+    margin: 8px 0;
+}
+
+
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+#adminLoginSection {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#adminLoginSection h2 {
+    color: #123c2c;
+    margin-bottom: 10px;
+}
+
+#adminLoginSection input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#adminLoginSection button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background: #123c2c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#adminLoginSection button:hover {
+    background: #1d6048;
+}
+
+#adminMessage {
+    margin-top: 12px;
+    color: #c0392b;
+}

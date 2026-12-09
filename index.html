@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trinity University | Home Exeat Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h2>TRINITY UNIVERSITY</h2>
+      <p>Home Exeat Management Portal</p>
+    </header>
+
+    <main>
+      <!-- HOMEPAGE -->
+      <div id="homePage">
+        <div class="welcome">
+          <h1>Welcome to Home Exeat Portal</h1>
+          <p>Apply for your home exeat easily and conveniently.</p>
+
+          <div class="buttons">
+            <button onclick="showAdminLogin()">Admin Login</button>
+            <button onclick="showLogin()">Student Login</button>
+            <button onclick="showRegister()">Register</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADMIN LOGIN -->
+
+      <div id="message"></div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Trinity University</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
