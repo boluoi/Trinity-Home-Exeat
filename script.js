@@ -6,29 +6,31 @@ const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 // STUDENT LOGIN
 function showLogin() {
-  document.querySelector(".welcome").style.display = "block";
+  document.querySelector(".welcome").style.display = "none";
 
   document.getElementById("message").innerHTML = `
-        <div class="form-box">
-            <h2>Student Login</h2>
+    <div class="form-box">
+      <h2>Student Login</h2>
 
-            <form onsubmit="loginStudent(event)">
-                <input type="email" id="loginEmail"
-                    placeholder="Email Address" required>
+      <form onsubmit="loginStudent(event)">
+        <input type="email" id="loginEmail"
+          placeholder="Email Address" required>
 
-                <input type="password" id="loginPassword"
-                    placeholder="Password" required>
+        <input type="password" id="loginPassword"
+          placeholder="Password" required>
 
-                <button type="submit">Login</button>
-            </form>
+        <button type="submit">Login</button>
+      </form>
 
-            <p id="loginMessage"></p>
+      <p id="loginMessage"></p>
 
-            <p>Don't have an account?
-                <a href="#" onclick="showRegister(); return false;">Register</a>
-            </p>
-        </div>
-    `;
+      <p>Don't have an account?
+        <a href="#" onclick="showRegister(); return false;">Register</a>
+      </p>
+
+      <button onclick="location.reload()">Back to Home</button>
+    </div>
+  `;
 }
 
 async function loginStudent(event) {
@@ -85,35 +87,37 @@ function showDashboard() {
 
 // STUDENT REGISTRATION
 function showRegister() {
-  document.querySelector(".welcome").style.display = "block";
+  document.querySelector(".welcome").style.display = "none";
 
   document.getElementById("message").innerHTML = `
-        <div class="form-box">
-            <h2>Student Registration</h2>
+    <div class="form-box">
+      <h2>Student Registration</h2>
 
-            <form onsubmit="registerStudent(event)">
-                <input type="text" id="fullName"
-                    placeholder="Full Name" required>
+      <form onsubmit="registerStudent(event)">
+        <input type="text" id="fullName"
+          placeholder="Full Name" required>
 
-                <input type="text" id="matricNumber"
-                    placeholder="Matric Number" required>
+        <input type="text" id="matricNumber"
+          placeholder="Matric Number" required>
 
-                <input type="email" id="email"
-                    placeholder="Email Address" required>
+        <input type="email" id="email"
+          placeholder="Email Address" required>
 
-                <input type="password" id="password"
-                    placeholder="Create Password" minlength="6" required>
+        <input type="password" id="password"
+          placeholder="Create Password" minlength="6" required>
 
-                <button type="submit">Create Account</button>
-            </form>
+        <button type="submit">Create Account</button>
+      </form>
 
-            <p id="registerMessage"></p>
+      <p id="registerMessage"></p>
 
-            <p>Already registered?
-                <a href="#" onclick="showLogin(); return false;">Login</a>
-            </p>
-        </div>
-    `;
+      <p>Already registered?
+        <a href="#" onclick="showLogin(); return false;">Login</a>
+      </p>
+
+      <button onclick="location.reload()">Back to Home</button>
+    </div>
+  `;
 }
 
 async function registerStudent(event) {
