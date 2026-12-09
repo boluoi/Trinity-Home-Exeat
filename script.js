@@ -629,3 +629,11 @@ async function printApplication(id) {
 
   printWindow.document.close();
 }
+
+window.addEventListener("DOMContentLoaded", function () {
+  const params = new URLSearchParams(window.location.search);
+
+  if (params.has("admin")) {
+    showAdminLogin();
+  }
+});
