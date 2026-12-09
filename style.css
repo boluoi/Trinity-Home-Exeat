@@ -204,3 +204,93 @@ footer {
     margin-top: 12px;
     color: #c0392b;
 }
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 18px 12px;
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    .dashboard,
+    .cards,
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    main, section, .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .dashboard, .cards, .summary-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card, .application-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
